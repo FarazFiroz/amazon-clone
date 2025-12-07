@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Amazon Clone</title>
+</head>
+<body>
+    <header>
+        <div id = "navbar-top">
+            <div id="nav-logo" class="border">
+                <img id="logo" src="assets/amazon-logo.png"></img>
+            </div>
+
+            <div id="nav-address" class="border">
+                <div id="address">
+                    <i id="address-icon" class="fa-solid fa-location-dot" style="color: #ffffff;"></i>
+                    <div>
+                        <p id="address-first">Deliver to</p>
+                        <p id="address-second">India</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="nav-search">
+                <select id="search-option" class="search">
+                    <option>All</option>
+                </select>
+                <input id="search-text" class="search" placeholder="Search Amazon">
+                <div id="search-logo" class="search">
+                    <i class="fa-solid fa-magnifying-glass" style="color: #ffffff;"></i>
+                </div>
+            </div>
+
+            <div id="nav-language" class="border">
+                <div id="language-box">
+                    <img id="language-flag" src="assets/us-flag.png">
+                    <p class="text-main">EN</p>
+                    <i id="dropdown-lang" class="fa-solid fa-caret-down fa-2xs" style="color: #cdcdcd;"></i>
+                </div>
+            </div>
+
+            <div id="nav-account" class="border">
+                <p class="text-sub">Hello, sign in</p>
+                <p class="text-main">Acccount & Lists</p>
+            </div>
+
+            <div id="nav-orders" class="border">
+                <p class="text-sub">Returns</p>
+                <p class="text-main">& Orders</p>
+            </div>
+
+            <div id="nav-cart" class=" border">
+                <i id="cart-logo" class="fa-solid fa-cart-shopping" style="color: #ffffff;"></i>
+                <p class="text-main">Cart</p>
+            </div>
+        </div>
+
+        <div id="navbar-bottom">
+            <div id="menu" class="border">
+                <i class="fa-solid fa-bars" style="color: #ffffff;"></i>
+                <p class="text-main">All</p>
+            </div>
+
+            <div class="border">
+                <p class="text-main">Today's Deals</p>
+            </div>
+
+            <div class="border">
+                <p class="text-main">Prime Video</p>
+            </div>
+
+            <div class="border">
+                <p class="text-main">Registry</p>
+            </div>
+
+            <div class="border">
+                <p class="text-main">Gift Cards</p>
+            </div>
+
+            <div class="border">
+                <p class="text-main">Customer Service</p>
+            </div>
+
+            <div class="border">
+                <p class="text-main">Sell</p>
+            </div>
+        </div>
+    </header>
+
+    <div id="hero-img">
+        <p>You are on amazon.com. You can also shop on Amazon India for millions of products with fast local delivery. <a href="#">Click here to go to amazon.in</a></p>
+    </div>
+
+    <div id="card-layout">
+        <div class="card">
+            <h3>Shop gifts by price</h3>
+            <div id="card-img-layout">
+                <div>
+                    <img class="card-img" src="assets/img1.jpg">
+                    <p class="subtext">Under 10$</p>
+                </div>
+                <div>
+                    <img class="card-img" src="assets/img2.jpg">
+                    <p class="subtext">Under 25$</p>
+                </div>
+            </div>
+
+            <div id="card-img-layout">
+                <div>
+                    <img class="card-img" src="assets/img3.jpg">
+                    <p class="subtext">Under 10$</p>
+                </div>
+                <div>
+                    <img class="card-img" src="assets/img4.jpg">
+                    <p class="subtext">Under 25$</p>
+                </div>
+            </div>
+
+            <a href="#">Discover more for holiday</a>
+        </div>
+        
+        <div class="card">
+            <h3>Shop gifts by recipient</h3>
+            <div id="card-img-layout">
+                <div>
+                    <img class="card-img" src="assets/img5.jpg">
+                    <p class="subtext">For him</p>
+                </div>
+                <div>
+                    <img class="card-img" src="assets/img6.jpg">
+                    <p class="subtext">For her</p>
+                </div>
+            </div>
+
+            <div id="card-img-layout">
+                <div>
+                    <img class="card-img" src="assets/img7.jpg">
+                    <p class="subtext">For kids</p>
+                </div>
+                <div>
+                    <img class="card-img" src="assets/img8.jpg">
+                    <p class="subtext">For teens</p>
+                </div>
+            </div>
+
+            <a href="#">Shop all gifts</a>
+        </div>
+
+        <div class="card">
+            <h3>Shop home essentials</h3>
+            <div id="card-img-layout">
+                <div>
+                    <img class="card-img" src="assets/img9.jpg">
+                    <p class="subtext">Cleaning Tools</p>
+                </div>
+                <div>
+                    <img class="card-img" src="assets/img10.jpg">
+                    <p class="subtext">Gome Storage</p>
+                </div>
+            </div>
+
+            <div id="card-img-layout">
+                <div>
+                    <img class="card-img" src="assets/img11.jpg">
+                    <p class="subtext">Home Decor</p>
+                </div>
+                <div>
+                    <img class="card-img" src="assets/img12.jpg">
+                    <p class="subtext">Bedding</p>
+                </div>
+            </div>
+
+            <a href="#">Discover more in Home</a>
+        </div>
+
+        <div class="card">
+            <h3>Get your game on</h3>
+            <div id="card-img-layout">
+                <img class="card-img-exception" src="assets/img13.jpg">
+            </div>
+
+            <a href="#">Shop gaming</a>
+        </div>
+
+        <div class="card">
+            <h3>Shop gifts by category</h3>
+            <div id="card-img-layout">
+                <div>
+                    <img class="card-img" src="assets/img14.jpg">
+                    <p class="subtext">Toys</p>
+                </div>
+                <div>
+                    <img class="card-img" src="assets/img15.jpg">
+                    <p class="subtext">Home & kitchen</p>
+                </div>
+            </div>
+
+            <div id="card-img-layout">
+                <div>
+                    <img class="card-img" src="assets/img16.jpg">
+                    <p class="subtext">Electronics</p>
+                </div>
+                <div>
+                    <img class="card-img" src="assets/img17.jpg">
+                    <p class="subtext">Sports & outdoors</p>
+                </div>
+            </div>
+
+            <a href="#">Discover more for holiday</a>
+        </div>
+
+        <div class="card">
+            <h3>Save more on deals</h3>
+            <div id="card-img-layout">
+                <div>
+                    <img class="card-img" src="assets/img18.jpg">
+                    <p class="subtext">Fashion</p>
+                </div>
+                <div>
+                    <img class="card-img" src="assets/img19.jpg">
+                    <p class="subtext">Toys</p>
+                </div>
+            </div>
+
+            <div id="card-img-layout">
+                <div>
+                    <img class="card-img" src="assets/img20.jpg">
+                    <p class="subtext">Home & kitchen</p>
+                </div>
+                <div>
+                    <img class="card-img" src="assets/img21.jpg">
+                    <p class="subtext">Electronics</p>
+                </div>
+            </div>
+
+            <a href="#">Discover more holiday deals</a>
+        </div>
+
+        <div class="card">
+            <h3>Shop holiday gift guides</h3>
+            <div id="card-img-layout">
+                <img class="card-img-exception" src="assets/img22.jpg">
+            </div>
+
+            <a href="#">Explore holiday gifts</a>
+        </div>
+
+        <div class="card">
+            <h3>Shop fashion for less</h3>
+            <div id="card-img-layout">
+                <div>
+                    <img class="card-img" src="assets/img23.jpg">
+                    <p class="subtext">Jeans under 50$</p>
+                </div>
+                <div>
+                    <img class="card-img" src="assets/img24.jpg">
+                    <p class="subtext">Tops under 25$</p>
+                </div>
+            </div>
+
+            <div id="card-img-layout">
+                <div>
+                    <img class="card-img" src="assets/img25.jpg">
+                    <p class="subtext">Dresses under 30$</p>
+                </div>
+                <div>
+                    <img class="card-img" src="assets/img26.jpg">
+                    <p class="subtext">Shoes under 50$</p>
+                </div>
+            </div>
+
+            <a href="#">See all deals</a>
+        </div>
+    </div>
+
+    <footer>
+        <div id="footer1">
+            <p>Back to top</p>
+        </div>
+
+        <div id="footer2">
+            <ul>
+                <p>Get to know us</p>
+                <a>Carrers</a>
+                <a>Blog</a>
+                <a>About Amazon</a>
+                <a>Investor Relations</a>
+                <a>Amazon Devices</a>
+                <a>Amazon Science</a>
+            </ul>
+
+            <ul>
+                <p>Make money with us</p>
+                <a>Sell on Amazon Business</a>
+                <a>Sell apps on Amazon</a>
+                <a>Become an Affiliate</a>
+                <a>Advertise Your Products</a>
+                <a>Self-Publish with Us</a>
+                <a>Host an Amazon Hub</a>
+                <a>›See More Make Money with Us</a>
+            </ul>
+
+            <ul>
+                <p>Amazon Payment Products</p>
+                <a>Amazon Business Card</a>
+                <a>Shop with Points</a>
+                <a>Reload Your Balance</a>
+                <a>Amazon Currency Converter</a>
+            </ul>
+
+            <ul>
+                <p>Let Us Help You</p>
+                <a>Amazon and COVID-19</a>
+                <a>Your Account</a>
+                <a>Your Orders</a>
+                <a>Shipping Rates & Policies</a>
+                <a>Returns & Replacements</a>
+                <a>Manage Your Content and Devices</a>
+                <a>Help</a>
+            </ul>
+        </div>
+
+        <div id="footer3">
+            <div>
+                <a href="#">Conditions of Use</a>
+                <a href="#">Privacy Notice</a>
+                <a href="#">Consumer Health Data Privacy Disclosure</a>
+                <a href="#">Your Ads Privacy Choices</a>
+            </div>
+            <p>© 1996-2025, Amazon.com, Inc. or its affiliates</p>
+        </div>
+    </footer>
+
+</body>
+</html>
